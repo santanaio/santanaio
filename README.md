@@ -57,19 +57,8 @@ class AntonioSantana:
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=antonioclp&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonioclp&layout=compact&locale=pt-br&langs_count=8&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=antonioclp&locale=pt_BR&background=0d1117&ring=8b5cf6&fire=8b5cf6&currStreakLabel=8b5cf6&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&hide_border=true" alt="Sequência de contribuições" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antonioclp/antonioclp/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/antonioclp/antonioclp/output/github-snake.svg" alt="Cobra comendo as contribuições" />
-  </picture>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonioclp&layout=compact&locale=pt-br&langs_count=8&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=antonioclp&locale=pt_BR&background=0d1117&ring=8b5cf6&fire=8b5cf6&currStreakLabel=8b5cf6&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&hide_border=true" alt="Sequência de contribuições" />
 </p>
 
 <p align="center">

@@ -3,12 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/antonioclp">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=13&duration=3500&pause=800&color=8B5CF6&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+eu+sou+o+Antonio;Desenvolvedor+Full+Stack;E-commerce%2C+APIs+e+integra%C3%A7%C3%B5es;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+Django;Estudando+agentes+de+IA" alt="Texto animado" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/antoniosgn/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
   <a href="mailto:antoniosnt.dev@gmail.com"><img src="https://img.shields.io/badge/antoniosnt.dev@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="E-mail" /></a>
 </p>
@@ -17,7 +11,7 @@
 
 ### Sobre mim
 
-<img src="./assets/pixel-dev.gif" alt="Pixel art de um desenvolvedor programando à noite" align="right" width="384" />
+<img src="./assets/pixel-pc.gif" alt="Pixel art de um computador com código na tela" align="right" width="384" />
 
 Sou desenvolvedor Full Stack e trabalho com e-commerce. Comecei a programar aos 16 anos com HTML e CSS e, desde então, passei pelo front-end e pelo back-end até chegar a sistemas mais complexos.
 

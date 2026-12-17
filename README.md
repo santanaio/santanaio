@@ -18,37 +18,11 @@
 
 ### Sobre mim
 
-Sou desenvolvedor Full Stack no **Armazém Paraíba**, atuando no setor de e-commerce. Comecei a programar aos 16 anos com HTML e CSS e, depois de entrar na **Trybe**, aprofundei meus conhecimentos em React e Node.js.
+Sou desenvolvedor Full Stack e trabalho com e-commerce. Comecei a programar aos 16 anos com HTML e CSS e, desde então, passei pelo front-end e pelo back-end até chegar a sistemas mais complexos.
 
-Hoje desenvolvo APIs REST com **Python**, **Django REST Framework** e **FastAPI**, trabalho com arquitetura orientada a eventos usando **Celery**, **Redis** e **Apache Kafka**, e construo funcionalidades para o e-commerce na **Oracle Commerce** e interfaces com **Next.js**. Também estudo agentes de IA e LLMs.
+No back-end, gosto de construir APIs REST com **Python**, **Django** e **FastAPI**, integrar serviços externos e trabalhar com arquitetura orientada a eventos usando **Celery**, **Redis** e **Kafka**. No front-end, uso **React** e **Next.js** com **TypeScript**. Também estudo agentes de IA e LLMs.
 
----
-
-### Experiência
-
-**Desenvolvedor Full Stack Júnior II** · Armazém Paraíba<br/>
-<sub>jun. 2025 – atual · Teresina, PI</sub>
-
-- APIs REST com Python, Django REST Framework e FastAPI, integradas a serviços externos
-- Arquitetura orientada a eventos com Celery, Redis e Apache Kafka
-- Funcionalidades de e-commerce na Oracle Commerce, com Server Side Extensions em Node.js, TypeScript e Express
-- Interfaces com Next.js, Material UI, Tailwind CSS e Storybook
-- Upload de arquivos ao Amazon S3 com URLs pré-assinadas e adoção do AWS Secrets Manager
-
-**Estágio em Desenvolvimento de Sistemas** · Armazém Paraíba<br/>
-<sub>dez. 2024 – jun. 2025 · Teresina, PI</sub><br/>
-Soluções full stack com React, Next.js, PostgreSQL e Django, com foco na integração de sistemas internos, e participação em discussões de arquitetura e decisões técnicas.
-
----
-
-### Formação
-
-**Tecnólogo em Análise e Desenvolvimento de Sistemas** · UniFacid Wyden<br/>
-<sub>2024 – 2026 · concluído</sub>
-
-**Desenvolvimento Web Full Stack** · Trybe · <sub>2023 · 1.500 horas</sub><br/>
-**Cloud Practitioner Essentials** · AWS · <sub>12 horas</sub><br/>
-**Inglês B1 (Intermediate)** · Cre8 · <sub>2025 · 80 horas</sub>
+Sou formado em Análise e Desenvolvimento de Sistemas e em Desenvolvimento Web Full Stack pela Trybe.
 
 ---
 

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/antonioclp">
-    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=3500&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Antonio+%F0%9F%91%8B;Desenvolvedor+Full+Stack;APIs%2C+integra%C3%A7%C3%B5es+e+aplica%C3%A7%C3%B5es+web;Next.js+%C2%B7+Django+%C2%B7+TypeScript+%C2%B7+Python;Estudando+agentes+de+IA+%F0%9F%A4%96" alt="Texto animado" />
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=3500&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Antonio;Desenvolvedor+Full+Stack;APIs%2C+integra%C3%A7%C3%B5es+e+aplica%C3%A7%C3%B5es+web;Next.js+%C2%B7+Django+%C2%B7+TypeScript+%C2%B7+Python;Estudando+agentes+de+IA" alt="Texto animado" />
   </a>
 </p>
 
@@ -16,20 +16,20 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### Sobre mim
 
 Sou desenvolvedor Full Stack e gosto de transformar regras de negócio em sistemas simples de manter. Trabalho principalmente com **TypeScript** e **Python**, construindo APIs, integrações com serviços externos e aplicações web.
 
 <table>
-  <tr><td>🔭 <b>Agora</b></td><td>Next.js, Django e Oracle Commerce</td></tr>
-  <tr><td>🛠️ <b>Experiência</b></td><td>APIs REST, e-commerce, gateways de pagamento e arquitetura orientada a eventos</td></tr>
-  <tr><td>🌱 <b>Estudando</b></td><td>Agentes de IA e LLMs</td></tr>
-  <tr><td>🎓 <b>Formação</b></td><td>Desenvolvimento Web pela Trybe</td></tr>
+  <tr><td><b>Agora</b></td><td>Next.js, Django e Oracle Commerce</td></tr>
+  <tr><td><b>Experiência</b></td><td>APIs REST, e-commerce, gateways de pagamento e arquitetura orientada a eventos</td></tr>
+  <tr><td><b>Estudando</b></td><td>Agentes de IA e LLMs</td></tr>
+  <tr><td><b>Formação</b></td><td>Desenvolvimento Web pela Trybe</td></tr>
 </table>
 
 ---
 
-### 🧰 Tecnologias
+### Tecnologias
 
 <table>
   <tr>
@@ -82,7 +82,7 @@ Sou desenvolvedor Full Stack e gosto de transformar regras de negócio em sistem
 
 ---
 
-### 📌 Projetos em destaque
+### Projetos em destaque
 
 <p align="center">
   <a href="https://github.com/antonioclp/y-social-media"><img src="https://github-readme-stats.vercel.app/api/pin/?username=antonioclp&repo=y-social-media&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="y-social-media" /></a>

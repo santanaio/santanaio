@@ -7,7 +7,7 @@
   <a href="mailto:antoniosnt.dev@gmail.com"><img src="https://img.shields.io/badge/antoniosnt.dev@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="E-mail" /></a>
 </p>
 
-<img src="./assets/pixel-sep.gif" alt="" width="100%" />
+<img src="./assets/pixel-sep.png" alt="" width="100%" />
 
 ### Sobre mim
 
@@ -21,48 +21,66 @@ Sou formado em Análise e Desenvolvimento de Sistemas e em Desenvolvimento Web F
 
 <br clear="right"/>
 
-<img src="./assets/pixel-sep.gif" alt="" width="100%" />
+<img src="./assets/pixel-sep.png" alt="" width="100%" />
 
 ### Tecnologias
 
-**Linguagens**<br/>
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-<img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+<table>
+  <tr>
+    <td><b>Linguagens</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Material%20UI-161B22?style=flat-square&logo=mui&logoColor=007FFF" alt="Material UI" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS" />
+      <img src="https://img.shields.io/badge/Storybook-161B22?style=flat-square&logo=storybook&logoColor=FF4785" alt="Storybook" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=44B78B" alt="Django" />
+      <img src="https://img.shields.io/badge/Django%20REST-161B22?style=flat-square&logo=django&logoColor=A30000" alt="Django REST" />
+      <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Dados e mensageria</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" />
+      <img src="https://img.shields.io/badge/Apache%20Kafka-161B22?style=flat-square&logo=apachekafka&logoColor=FFFFFF" alt="Apache Kafka" />
+      <img src="https://img.shields.io/badge/Celery-161B22?style=flat-square&logo=celery&logoColor=37814A" alt="Celery" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud e ferramentas</b></td>
+    <td>
+      <img src="./assets/aws.svg" alt="AWS" />
+      <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+      <img src="https://img.shields.io/badge/Vim-161B22?style=flat-square&logo=vim&logoColor=019733" alt="Vim" />
+    </td>
+  </tr>
+</table>
 
-**Front-end**<br/>
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-<img src="https://img.shields.io/badge/Material%20UI-161B22?style=flat-square&logo=mui&logoColor=007FFF" alt="Material UI" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS" />
-<img src="https://img.shields.io/badge/Storybook-161B22?style=flat-square&logo=storybook&logoColor=FF4785" alt="Storybook" />
-
-**Back-end**<br/>
-<img src="https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=44B78B" alt="Django" />
-<img src="https://img.shields.io/badge/Django%20REST-161B22?style=flat-square&logo=django&logoColor=A30000" alt="Django REST" />
-<img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
-<img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-
-**Dados e mensageria**<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-<img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" />
-<img src="https://img.shields.io/badge/Apache%20Kafka-161B22?style=flat-square&logo=apachekafka&logoColor=FFFFFF" alt="Apache Kafka" />
-<img src="https://img.shields.io/badge/Celery-161B22?style=flat-square&logo=celery&logoColor=37814A" alt="Celery" />
-
-**Cloud e ferramentas**<br/>
-<img src="./assets/aws.svg" alt="AWS" />
-<img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-<img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-<img src="https://img.shields.io/badge/Vim-161B22?style=flat-square&logo=vim&logoColor=019733" alt="Vim" />
-
-<img src="./assets/pixel-sep.gif" alt="" width="100%" />
+<img src="./assets/pixel-sep.png" alt="" width="100%" />
 
 ### Projetos em destaque
 

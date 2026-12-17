@@ -91,7 +91,7 @@ Sou desenvolvedor Full Stack e gosto de transformar regras de negócio em sistem
     <th align="left">Stack</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/antonioclp/y-social-media"><b>y-social-media</b></a></td>
+    <td><a href="https://github.com/antonioclp/y-social-media"><b>y&#8209;social&#8209;media</b></a></td>
     <td>Rede social inspirada no X, com cadastro, login, perfil, publicações e comentários.</td>
     <td><img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /><br/><img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /><br/><img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /></td>
   </tr>

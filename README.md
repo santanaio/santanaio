@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/antoniosgn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:antonionetosg6@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <img src="https://komarev.com/ghpvc/?username=antonioclp&label=Visitas&color=8b5cf6&style=for-the-badge" alt="Visitas ao perfil" />
+  <a href="https://www.linkedin.com/in/antoniosgn/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:antonionetosg6@gmail.com">antonionetosg6@gmail.com</a>
 </p>
 
 ---
@@ -20,12 +20,9 @@
 
 Sou desenvolvedor Full Stack e gosto de transformar regras de negócio em sistemas simples de manter. Trabalho principalmente com **TypeScript** e **Python**, construindo APIs, integrações com serviços externos e aplicações web.
 
-<table>
-  <tr><td><b>Agora</b></td><td>Next.js, Django e Oracle Commerce</td></tr>
-  <tr><td><b>Experiência</b></td><td>APIs REST, e-commerce, gateways de pagamento e arquitetura orientada a eventos</td></tr>
-  <tr><td><b>Estudando</b></td><td>Agentes de IA e LLMs</td></tr>
-  <tr><td><b>Formação</b></td><td>Desenvolvimento Web pela Trybe</td></tr>
-</table>
+Hoje atuo com **Next.js**, **Django** e **Oracle Commerce**, e tenho experiência com APIs REST, e-commerce, gateways de pagamento e arquitetura orientada a eventos. Também estudo agentes de IA e LLMs.
+
+Sou graduado em **Análise e Desenvolvimento de Sistemas** pela **UniFacid Wyden** e formado em **Desenvolvimento Web** pela **Trybe**.
 
 ---
 

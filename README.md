@@ -84,24 +84,24 @@ Sou formado em Análise e Desenvolvimento de Sistemas e em Desenvolvimento Web F
 
 ### Projetos em destaque
 
-**[y-social-media](https://github.com/antonioclp/y-social-media)**<br/>
+**[y-social-media](https://github.com/santanaio/y-social-media)**<br/>
 Rede social inspirada no X, com cadastro, login, perfil, publicações e comentários.<br/>
 <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
 <img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
 
-**[language-school](https://github.com/antonioclp/language-school)**<br/>
+**[language-school](https://github.com/santanaio/language-school)**<br/>
 Plataforma para consultar e gerenciar as notas dos alunos de uma escola de idiomas.<br/>
 <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
 <img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
 
-**[portfolio](https://github.com/antonioclp/portfolio)**<br/>
+**[portfolio](https://github.com/santanaio/portfolio)**<br/>
 Portfólio pessoal com apresentação, experiências, currículo e projetos.<br/>
 <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
 <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
 
-**[trybe-learning](https://github.com/antonioclp/trybe-learning)**<br/>
+**[trybe-learning](https://github.com/santanaio/trybe-learning)**<br/>
 Os 19 projetos do curso de Desenvolvimento Web da Trybe, do front-end ao back-end.<br/>
 <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />

@@ -7,11 +7,11 @@
   <a href="mailto:antoniosnt.dev@gmail.com"><img src="https://img.shields.io/badge/antoniosnt.dev@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="E-mail" /></a>
 </p>
 
-<img src="./assets/pixel-sep.png" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### Sobre mim
 
-<img src="./assets/pixel-pc.gif" alt="Pixel art de um computador com código na tela" align="right" width="384" />
+<img src="./assets/terminal.svg" alt="Ilustração de um editor de código" align="right" width="380" />
 
 Sou desenvolvedor Full Stack e trabalho com e-commerce. Comecei a programar aos 16 anos com HTML e CSS e, desde então, passei pelo front-end e pelo back-end até chegar a sistemas mais complexos.
 
@@ -21,7 +21,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e em Desenvolvimento Web F
 
 <br clear="right"/>
 
-<img src="./assets/pixel-sep.png" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### Tecnologias
 
@@ -80,7 +80,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e em Desenvolvimento Web F
   </tr>
 </table>
 
-<img src="./assets/pixel-sep.png" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### Projetos em destaque
 

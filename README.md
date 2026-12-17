@@ -84,15 +84,30 @@ Sou desenvolvedor Full Stack e gosto de transformar regras de negócio em sistem
 
 ### Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/antonioclp/y-social-media"><img src="https://github-readme-stats.vercel.app/api/pin/?username=antonioclp&repo=y-social-media&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="y-social-media" /></a>
-  <a href="https://github.com/antonioclp/language-school"><img src="https://github-readme-stats.vercel.app/api/pin/?username=antonioclp&repo=language-school&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="language-school" /></a>
-  <a href="https://github.com/antonioclp/trybe-learning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=antonioclp&repo=trybe-learning&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="trybe-learning" /></a>
-  <a href="https://github.com/antonioclp/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=antonioclp&repo=portfolio&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9&hide_border=true" alt="portfolio" /></a>
-</p>
-
----
-
-<p align="center">
-  <i>Aberto a conversar sobre oportunidades, projetos e tecnologia.</i>
-</p>
+<table>
+  <tr>
+    <th align="left">Projeto</th>
+    <th align="left">Descrição</th>
+    <th align="left">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/antonioclp/y-social-media"><b>y-social-media</b></a></td>
+    <td>Rede social inspirada no X, com cadastro, login, perfil, publicações e comentários.</td>
+    <td><img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /><br/><img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /><br/><img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/antonioclp/language-school"><b>language&#8209;school</b></a></td>
+    <td>Plataforma para consultar e gerenciar as notas dos alunos de uma escola de idiomas.</td>
+    <td><img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /><br/><img src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /><br/><img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/antonioclp/portfolio"><b>portfolio</b></a></td>
+    <td>Portfólio pessoal com apresentação, experiências, currículo e projetos.</td>
+    <td><img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /><br/><img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/antonioclp/trybe-learning"><b>trybe&#8209;learning</b></a></td>
+    <td>Os 19 projetos do curso de Desenvolvimento Web da Trybe, do front-end ao back-end.</td>
+    <td><img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /><br/><img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /><br/><img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="SQL" /></td>
+  </tr>
+</table>

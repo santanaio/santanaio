@@ -40,7 +40,6 @@
 
 | Projeto | Descrição | Stack |
 | :---: | :---: | :---: |
-| 🔗 Lumina | Agente de IA que gera tabelas e relatórios utilizando LLM | Django, LangChain, MySQL, Next.js |
 | [🔗 y-social-media](https://github.com/antonioclp/y-social-media) | Rede social full stack inspirada no X | Next.js, Spring Boot, MySQL |
 | [🔗 language-school](https://github.com/antonioclp/language-school) | Gestão de notas de uma escola de idiomas | Next.js, Spring Boot, MySQL |
 | [🔗 trybe-learning](https://github.com/antonioclp/trybe-learning) | Projetos do curso de Desenvolvimento Web da Trybe | JavaScript, TypeScript, SQL |
